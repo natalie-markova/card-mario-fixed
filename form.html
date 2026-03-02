@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form — Super Mario</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./img/logo.jpg" type="image/x-icon">
+</head>
+<body class="min-vh-100 d-flex flex-column overflow-x-hidden">
+    <header class="navbar navbar-expand-lg bg-success border-bottom border-4 border-dark">
+        <div class="container-fluid py-2">
+            <div class="d-flex flex-wrap align-items-center w-100">
+                <a class="d-flex align-items-center text-decoration-none text-white navbar-brand mb-0 me-2" href="./index.html">
+                    <img src="./img/logo.jpg" alt="Logo" width="56" height="45" class="d-inline-block align-text-top me-2 rounded">
+                    <span class="fs-4 fw-bold brand-animate">Super Mario</span>
+                </a>
+                <button class="navbar-toggler border-2 border-white d-lg-none ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Открыть меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse flex-grow-1" id="navbarNav">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 gap-2 gap-lg-3 mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link text-white fs-4" href="./index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-white fs-4" href="./contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link text-white fs-4" href="./form.html">Form</a></li>
+                    </ul>
+                    <form class="d-flex justify-content-end" role="search">
+                        <input class="form-control form-control-sm bg-dark text-white border-dark me-1 w-auto" style="max-width: 10rem;" type="search" placeholder="Поиск" aria-label="Поиск">
+                        <button class="btn btn-sm btn-dark text-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="container-fluid flex-grow-1 py-3 d-flex align-items-center">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-5">
+                    <form class="p-3 rounded bg-dark bg-opacity-25">
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label text-dark fw-bold">Email address</label>
+                            <input type="email" class="form-control bg-success bg-opacity-50 border-dark" id="exampleInputEmail1" placeholder="Enter email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label text-dark fw-bold">Password</label>
+                            <input type="password" class="form-control bg-success bg-opacity-50 border-dark" id="exampleInputPassword1" placeholder="Password">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input bg-success border-dark" id="exampleCheck1">
+                            <label class="form-check-label text-dark" for="exampleCheck1">Check me</label>
+                        </div>
+                        <a href="./Thanks.html" class="btn btn-dark text-success">send!</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="border-top border-4 border-dark py-2 bg-success">
+        <div class="container-fluid text-center text-dark small">
+            <p class="mb-0"> The site's content is created for educational purposes. All images are the result of artificial intelligence. The character is not used for commercial purposes. Moscow, 2025 г. Natalie Markova. </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
